@@ -37,7 +37,8 @@ requirements:
     - scikit-learn
     - scipy
     - shap
-    - slicer ==0.0.7
+    # Remove slicer pin here to allow for py>312 support
+    - slicer # ==0.0.7
     - tqdm >4.25.0
 
 test:
